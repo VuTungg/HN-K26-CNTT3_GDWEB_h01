@@ -1,25 +1,25 @@
 # BÀI LÀM PHA 1 – HACKATHON 01
 
 - **Mã đề:** 02
-- **Họ tên:**
-- **Lớp:**
-- **Link repository:**
-- **Hệ điều hành (Windows/macOS):**
-- **Trình duyệt dùng để kiểm tra (Chrome/Edge…):**
+- **Họ tên:Vũ Nam Tùng**
+- **Lớp:CNTT3**
+- **Link repository:https://github.com/VuTungg/HN-K26-CNTT3_GDWEB_h01**
+- **Hệ điều hành (Windows/macOS):Windows**
+- **Trình duyệt dùng để kiểm tra (Chrome/Edge…):Edge**
 
 > Pha 1 chấm trực tiếp trên các file trong thư mục luami. Đánh dấu `[x]` vào các mục đã làm để tự kiểm tra.
 
 ## 4.1. Khung trang và thẻ ngữ nghĩa
 
-- [ ] lang, viewport, title (index.html); viewport (dat-banh.html)
-- [ ] header, nav, main, footer
-- [ ] Một h1; mỗi section có h2
-- [ ] alt cho ảnh; link Facebook mở tab mới
+- [x] lang, viewport, title (index.html); viewport (dat-banh.html)
+- [x] header, nav, main, footer
+- [x] Một h1; mỗi section có h2
+- [x] alt cho ảnh; link Facebook mở tab mới
 
 ## 4.2. Bảng
 
-- [ ] caption, thead, tbody, tfoot
-- [ ] rowspan, colspan
+- [x] caption, thead, tbody, tfoot
+- [x] rowspan, colspan
 
 ## 4.3. Biểu mẫu
 
